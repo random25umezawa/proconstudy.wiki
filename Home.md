@@ -5,9 +5,9 @@
 * 雑多
 * stlについて
 * [STL(vector)](vector)
-* STL(stack,queue)
-* STL(priority_queue)
+* STL(stack,queue,priority_queue)
 * STL(map,unordered_map)
+* STL(自作クラス・構造体に順序付けする)
 * STL(使用頻度高い関数)
 
 # アルゴリズムなど
