@@ -8,3 +8,4 @@
 * STL(stack,queue)
 * STL(priority_queue)
 * STL(map,unordered_map)
+* STL(使用頻度高い関数)
