@@ -2,7 +2,7 @@
 # 基本知識とテク
 
 * C,C++での入出力
-* 基本知識とテク
+* 雑多
 * stlについて
 * [STL(vector)](vector)
 * STL(stack,queue)
