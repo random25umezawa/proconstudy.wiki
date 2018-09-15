@@ -85,5 +85,5 @@ int main() {
 # 参考問題
 
 # 参考ページ
-C++日本語リファレンス https://cpprefjp.github.io/reference/vector.html
+C++日本語リファレンス https://cpprefjp.github.io/reference/vector.html  
 C++ 動的配列クラス std::vector 入門 http://vivi.dyndns.org/tech/cpp/vector.html
