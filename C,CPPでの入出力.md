@@ -62,7 +62,7 @@ output
 特殊文字(エスケープシーケンス) - 文字と数値 - C言語 入門 - CppDrive - http://www.cppdrive.jp/cstart/num/index5.html
 
 例)
-```
+```c
 printf("YATTA!\n");
 ```
 
@@ -92,7 +92,17 @@ printf("%s\n",str);
 配列はポインタなので、scanfの第二引数以降で渡す際に&をつける必要はありません。
 
 ## 桁揃え
+
+フォーマット指定子一覧 - https://www.k-cube.co.jp/wakaba/server/format.html
+
 ## 2次元文字列での入力
+
+***
+***
+***
+***
+***
+
 
 # C\+\+の場合
 
@@ -125,7 +135,7 @@ c\+\+でコードを書くときに使う基本の関数は大抵この中にあ
 
 `using namespace std;`を使わない場合は、stdに所属する変数や関数を参照するときに毎回`std::`を付ける必要がある。
 
-```
+```cpp
 // using namespace std; しない場合
 int a;
 std::cin >> a;
@@ -141,7 +151,7 @@ coutは出力したい変数を<<で繋いで記述する。
 
 どちらもポインタで指定する必要はない。
 
-```
+```cpp
 int      a;
 long int b;
 float    c;
