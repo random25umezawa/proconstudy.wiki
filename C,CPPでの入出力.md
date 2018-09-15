@@ -152,13 +152,20 @@ coutは出力したい変数を<<で繋いで記述する。
 どちらもポインタで指定する必要はない。
 
 ```cpp
-int      a;
-long int b;
-float    c;
-double   d;
-string   s;
-cin >> a >> b >> c >> d >> s;
-cout << a << "," << b << "," << c << "," << d << "," << e << endl;
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+  int      a;
+  long int b;
+  float    c;
+  double   d;
+  string   s;
+  cin >> a >> b >> c >> d >> s;
+  cout << a << "," << b << "," << c << "," << d << "," << e << endl;
+  return 0;
 ```
 
 endlは改行文字。
