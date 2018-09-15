@@ -13,6 +13,7 @@ int main() {
   int a;
   scanf("%d",&a);
   printf("%d\n",a);
+  return 0;
 }
 ```
 
@@ -92,3 +93,66 @@ printf("%s\n",str);
 
 ## 桁揃え
 ## 2次元文字列での入力
+
+# C\+\+の場合
+
+## 概要
+
+* 入力はcin
+* 出力はcout
+* <<と>>を使って繋げる
+* 型を明示しなくて良い
+* ポインタじゃなくて良い
+* 名前空間stdに所属
+
+```cpp
+import <iostream>
+
+using namespace std;
+
+int main() {
+  int a;
+  cin >> a;
+  cout << a << endl;
+  return 0;
+}
+```
+
+## std
+
+名前空間というものの中でメジャーなやつ。  
+c\+\+でコードを書くときに使う基本の関数は大抵この中にある。
+
+`using namespace std;`を使わない場合は、stdに所属する変数や関数を参照するときに毎回`std::`を付ける必要がある。
+
+```
+// using namespace std; しない場合
+int a;
+std::cin >> a;
+std::cout << a << std::endl;
+```
+
+## cin,cout,endl
+
+cin,coutはそれぞれ、型を自動で判別して入力,出力してくれる。  
+
+cinは入力したい変数を>>で繋いで記述し、  
+coutは出力したい変数を<<で繋いで記述する。
+
+どちらもポインタで指定する必要はない。
+
+```
+int      a;
+long int b;
+float    c;
+double   d;
+string   s;
+cin >> a >> b >> c >> d >> s;
+cout << a << "," << b << "," << c << "," << d << "," << e << endl;
+```
+
+endlは改行文字。
+
+## 桁揃えやフォーマット
+
+iostreamでやるのはめんどくさいのでprintfでやったほうが良い。
