@@ -1,8 +1,8 @@
 
 # 基本知識とテク
 
-* C,C++での入出力
-* 基本
+* [C,C++での入出力](C,CPPでの入出力)
+* [基本](基本)
 * stlについて
 * [STL(vector)](vector)
 * STL(stack,queue,priority_queue)
