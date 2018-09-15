@@ -3,7 +3,7 @@
 **vector**は可変長配列です。
 
 以下のようにして使います。
-```
+```cpp
 #include <iostream>
 #include <vector>
 
@@ -56,7 +56,7 @@ int main() {
 # 参考プログラム
 
 ## 10000までの素数を出力する
-```
+```cpp
 #include <iostream>
 #include <vector>
 
