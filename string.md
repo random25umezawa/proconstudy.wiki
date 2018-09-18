@@ -110,3 +110,4 @@ http://vivi.dyndns.org/tech/cpp/string.html#split
 # 参考ページ
 C++日本語リファレンス https://cpprefjp.github.io/reference/string/basic_string.html  
 C++ 動的配列クラス std::vector 入門 http://vivi.dyndns.org/tech/cpp/string.html
+Introduction to Programming I - String - http://judge.u-aizu.ac.jp/onlinejudge/topic.jsp?cid=2#problems/ITP1_9
