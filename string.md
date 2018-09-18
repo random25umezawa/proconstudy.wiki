@@ -45,7 +45,20 @@ int main() {
 # 各種関数
 
 ## コンストラクタ
-`string str;  // 長さ0の文字列`
+```cpp
+// 長さ0の文字列
+string str1;
+// 指定文字列で初期化
+string str2 = "hoge";
+string str3("huga");
+```
+
+## 要素数取得
+```cpp
+// どっちでもOK
+int hoge = str.size();
+int huga = str.length();
+```
 
 ## 演算子
 ```cpp
@@ -56,6 +69,42 @@ str += "world";
 // インデックス要素
 cout << str[5] << endl;
 ```
+
+## 文字列検索
+```cpp
+string str = "Kittens of a cat, Child of a lion A lion.";
+string find_word = "of";
+
+string::size_type pos;
+do{
+  // find_wordを指定インデックス以降から検索する(文字列全体を検索するなら第二引数は不要)
+  pos = str.find(find_word, pos + find_word.length());
+  cout << pos << endl;
+}while(pos != string::npos);
+```
+
+## 文字列切り取り
+
+```cpp
+string str = "abcdefg";
+// substr(a,b)は a <= i < b になる範囲を取ってくる
+string res1 = str.substr(2); // "cdefg"
+string res2 = str.substr(2,5); // "cde"
+```
+
+## 文字列比較
+```
+// 後で書く
+```
+
+## 文字列分割
+
+何故か標準で用意されてないので必要なら自分で用意してください。  
+大抵の言語では "apple,banana,cherry".split(",") => {"apple","banana","cherry"} みたいになる関数があります。 
+http://vivi.dyndns.org/tech/cpp/string.html#split
+
+# 問題
+白昼夢 - https://beta.atcoder.jp/contests/arc065/tasks/arc065_a
 
 # 参考ページ
 C++日本語リファレンス https://cpprefjp.github.io/reference/string/basic_string.html  
