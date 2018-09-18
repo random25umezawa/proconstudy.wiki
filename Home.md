@@ -8,7 +8,7 @@
 * STL(stack,queue,priority_queue)
 * STL(map,unordered_map)
 * STL(自作クラス・構造体に順序付けする)
-* STL(string)
+* [STL(string)](string)
 * STL(iterator)
 * STL(使用頻度高い関数)
 
