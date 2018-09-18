@@ -96,6 +96,7 @@ string res2 = str.substr(2,5); // "cde"
 ```
 // 後で書く
 ```
+http://judge.u-aizu.ac.jp/onlinejudge/commentary.jsp?id=ITP1_9_C&pattern=pre&type=language&filter=C%2B%2B
 
 ## 文字列分割
 
