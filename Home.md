@@ -3,7 +3,7 @@
 
 * [C,C++での入出力](C,CPPでの入出力)
 * [基本](基本)
-* stlについて
+* [C++の基本(std,stl,参照など)](CPPの基本)
 * [STL(vector)](vector)
 * STL(stack,queue,priority_queue)
 * STL(map,unordered_map)
